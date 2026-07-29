@@ -1,0 +1,19 @@
+# Rust build output
+target/
+
+# Build output
+bin/
+
+# Coverage and profiling artifacts
+*.profraw
+*.profdata
+lcov.info
+coverage.*
+*.out
+
+# env file
+.env
+
+# Editor/IDE
+# .idea/
+# .vscode/
